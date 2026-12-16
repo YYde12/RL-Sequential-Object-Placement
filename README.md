@@ -6,14 +6,14 @@ This thesis combines **MaskablePPO** with a contact-based heuristic. On the 10 �
 
 [Algorithm](#algorithm) · [Results](#results) · [Quick start](#quick-start) · [Training](#training) · [Code guide](#code-guide) · [Reference](#reference)
 
-| 2D · Tetromino packing | 3D · Suitcase packing |
+| 2D · Tetris packing | 3D · Suitcase packing |
 |:---:|:---:|
 | [![2D pieces stacking in a rectangular grid](media/packing-2d.gif)](media/packing-2d.mp4) | [![Suitcases filling a simulated container](media/packing-3d.gif)](media/packing-3d.mp4) |
 | [Watch full video · 61 s](media/packing-2d.mp4) | [Watch full video · 23 s](media/packing-3d.mp4) |
 
 *Previews play at roughly 2× speed. Each video shows individual runs. The tables below report averages across test sequences.*
 
-> **Public release** · Includes 2D source code and a runnable baseline. The 3D implementation is confidential. Only its demonstration and aggregate results are shared.
+> **Public release** · Includes 2D source code and a runnable baseline. For the 3D implementation only its demonstration and aggregate results are shared.
 
 ## Algorithm
 
